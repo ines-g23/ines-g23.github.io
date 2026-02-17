@@ -1,0 +1,52 @@
+.titre1  {
+      color : palevioletred ;
+      font-size : x-large ;
+      font-style: oblique;
+      transition: all 0.5s ease-in-out;
+}
+
+.titre1:hover {
+      color : rgb(203, 100, 134) ;
+      font-size : 25px ;
+      font-style: oblique;
+      transition: all 0.5s ease-in-out, background-color 0.3s ease-in-out;
+}
+.titre2  {
+      color : rgb(155, 10, 61) ;
+      font-size : x-large ;
+      text-decoration: underline;
+}
+
+.nom {
+      grid-area: header;
+      color : rgb(127, 41, 95) ;
+      font-size : x-large ;
+      text-decoration: underline;
+      font-style: italic;
+}
+
+section {
+      background-color: rgb(243, 218, 238);
+      margin-bottom: 5px;
+      align-items: center;
+}
+
+#droite {
+      grid-area: sidebar;
+}
+
+.container {
+  display: grid;
+  grid-template-columns:
+    1fr 1fr 1fr 1fr;
+  grid-template-areas:
+    "header header header header"
+    "main   main   .      sidebar"
+    "footer footer footer sidebar";
+}
+
+.alignement{
+     align-items: center; 
+     text-decoration: underline;
+     
+}
