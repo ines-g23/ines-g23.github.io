@@ -5,66 +5,93 @@
     <link rel="stylesheet" href="cv.css">
   </head>
   <body>
-      <div>
-      <section class = "info_personnelles">
-        <div class="nom" id="nom"> Inès
-        </div>
-        <p> 20 ans </p>
-      </section>
-      <section class = "stage">
-        <a href= "recherche.html"> Recherche stage ouvrier </a> 
-      </section>
+      <div class="layout">
+      
+      <div class="gauche">
+        <section class = "info_personnelles">
+          <div class="nom" id="nom"> Inès
+          </div >
+          <p> 20 ans </p>
+          <p> Adresse mail : XX@XX</p>
+          <p> Téléphone : XX </p>
+
+        </section>
+        <img src="photo_ines.jpeg" class="image" alt="Photo de CV" width="299" height="326">
+      </div>
+
+      <div class="droite">
+        <section class = "stage">
+          <a href= "recherche.html"> Recherche stage ouvrier </a> 
+        </section>
+
+
       <section class = "Mes_compétences ">
         <p class="titre1"> Mes compétences </p>
         <ul class="alignement">
-        <li> Programmation</li>
-        <li> Travail d'équipe </li>
-        <li class="normal">
-          <div class = "liste">
-            
-          </div>
+        <li class="tooltip"> Programmation
+          <span class="tooltiptext">Écriture de code, algorithmique, résolution de problèmes</span>
+        </li>
+        <li class="tooltip"> Travail d'équipe
+          <span class="tooltiptext">Communication, coordination et coopération sur des projets</span>
+        </li>
+        <li class="tooltip normal"> Sens des reponsabilité
+          <span class="tooltiptext">Fiabilité, respect des délais, autonomie</span>
+        </li>
+        <li class="tooltip"> Organisation
+          <span class="tooltiptext">Planification, priorisation et gestion de tâches</span>
         </li>
         </ul>
       </section>
       <section class = "Formations">
         <p class="titre1"> Formations </p>
         <ul>
-        <li> 2025 - ajd : Ecole des Mines de Paris </li>
-        <li> 2023 - 2025 : Prépa CPGE au lycée Clémenceau à Nantes </li>
-        <li> 2020 - 2023 : Lycée Sainte Marie à Cholet </li>
+        <li class="tooltip"> 2025 - aujourd'hui : Ecole des Mines de Paris
+          <span class="tooltiptext">Ingénierie générale, maths, physique, informatique et projets technique</span>
+        </li>
+        <li class="tooltip"> 2023 - 2025 : Prépa CPGE au lycée Clémenceau à Nantes
+          <span class="tooltiptext">Classes préparatoires scientifiques : maths intensives, physique, chimie et informatique</span>
+        </li>
+        <li class="tooltip"> 2020 - 2023 : Lycée Sainte Marie à Cholet
+          <span class="tooltiptext">Baccalauréat scientifique avec mention, bases solides en sciences et langues</span>
+        </li>
         </ul>
       </section>
       <section class = "Mes_expériences">
         <p class="titre1"> Mes expériences </p>
         <ul>
-        <li> <span style="background-color: #b8adad;">
-          Projet sel
-        </span>   : étude des cavités salines  </li>
-        <li> <span style="background-color: #b8adad;">
-          juillet 2023 
-        </span> : serive en restauration</li>
-        <li>   <span style="background-color: #b8adad;">
-          sept 2025 - aujourd'hui 
-        </span> : cours de soutien en mathématiques et en physique-chimie </li>
+        <li class="tooltip"> Novembre 2025 : Projet sel, étude des cavités salines
+          <span class="tooltiptext">Projet de géologie appliquée avec modélisation et résultats terrain</span>
+        </li>
+        <li class="tooltip"> Juillet 2023  : service en restauration
+          <span class="tooltiptext">Adaptabilité, gestion du stress et service client</span>
+        </li>
+        <li class="tooltip"> Sept 2025 - aujourd'hui : cours de soutien en mathématiques et en physique-chimie
+          <span class="tooltiptext">Pédagogie, explication de concepts et suivi d'élèves</span>
+        </li>
         </ul>
       </section>
-    </div>
+    
     <section class = "Langues">
       <p class="titre1"> Langues </p>
       <ul>
-      <li> <span style="background-color: #b8adad;">
-        Français
-      </span>   : C2 </li>
-      <li> <span style="background-color: #b8adad;"> 
-        Anglais    </span> : B2-C1</li>
-      <li>   <span style="background-color: #b8adad;">
-      Espagnol
-      </span>: A2 </li>
+      <li class="tooltip"> Français : C2
+        <span class="tooltiptext">Langue maternelle, excellente communication écrite et orale</span>
+      </li>
+      <li class="tooltip"> Anglais : C1
+        <span class="tooltiptext">Lecture et expression avancée, pratique professionnelle</span>
+      </li>
+      <li class="tooltip"> Espagnol : A2
+        <span class="tooltiptext">Compréhension basique et conversation introductive</span>
+      </li>
+      <li class="tooltip"> Coréen : A1
+        <span class="tooltiptext">Bases de grammaire et vocabulaire, initiation</span>
+      </li>
       </ul>
     </section>
-    <div class="container">
-      <div id="droite"> adresse-mail </div>
+    </div>
+    
     </div>
 
+  <script src="cv.js" defer></script>
   </body>
 </html>
