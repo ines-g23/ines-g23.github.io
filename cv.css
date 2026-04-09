@@ -23,14 +23,36 @@
       font-size : x-large ;
       text-decoration: underline;
       font-style: italic;
+      text-align: center;
 }
 
 section {
-      background-color: rgb(243, 218, 238);
-      margin-bottom: 5px;
+      background-color: rgb(255, 255, 255);
+      margin: 10px;
       align-items: center;
+      opacity: 0;
+      transform: translateY(20px);
+      animation-fill-mode: both;
 }
 
+.layout.loaded section {
+      animation: fadeInUp 0.6s ease forwards;
+}
+
+@keyframes fadeInUp {
+      0% {
+            opacity: 0;
+            transform: translateY(20px);
+      }
+      100% {
+            opacity: 1;
+            transform: translateY(0);
+      }
+}
+
+section.p {
+  padding : 5px;
+}
 #droite {
       grid-area: sidebar;
 }
@@ -45,8 +67,102 @@ section {
     "footer footer footer sidebar";
 }
 
-.alignement{
-     align-items: center; 
-     text-decoration: underline;
-     
+
+.layout {
+  display: flex;
+  gap: 0 px;
+  /* fill viewport height so children can align vertically */
+  min-height: 100vh;
+}
+
+/* left column: items stick to top */
+.gauche {
+  flex: 30%;
+  background-color: rgb(10, 74, 164); 
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.gauche section {
+  margin : 5px;
+  padding : 5 px;
+}
+/* right column: items stick to bottom */
+.droite {
+  flex: 70%;
+  background-color: rgb(125, 101, 210);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.droite section {
+  margin : 20px;
+}
+
+.tooltip {
+  position: relative;
+  display: inline-block;
+  cursor: help;
+  display : block;
+}
+
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 240px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  text-align: left;
+  border-radius: 5px;
+  padding: 6px 8px;
+  position: absolute;
+  z-index: 10;
+  top: -10px;
+  right: 105%;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+  pointer-events: none;
+  
+}
+
+.tooltip .tooltiptext::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  margin-top: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: transparent rgba(0, 0, 0, 0.8) transparent transparent;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
+
+.image{
+  margin : 20px;
+  align-items: center; 
+}
+
+/* responsive adjustments for phone */
+@media (max-width: 600px) {
+  .layout {
+    flex-direction: column;
+    /* allow natural height so sections follow each other */
+    height: auto;
+  }
+  .gauche,
+  .droite {
+    flex: none;
+    width: 100%;
+  }
+  .droite {
+    /* treat like normal block so content comes right after left section */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
 }
